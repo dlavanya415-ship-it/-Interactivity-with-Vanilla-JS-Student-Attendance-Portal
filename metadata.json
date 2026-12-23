@@ -1,0 +1,6 @@
+{
+  "name": "Attendance Ledger",
+  "description": "Zero-dependency Vanilla JS Student Attendance Portal filtering, sorting, and paginating 45,000 records with live performance timings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

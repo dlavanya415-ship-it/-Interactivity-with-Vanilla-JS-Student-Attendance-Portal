@@ -1,0 +1,53 @@
+{
+  "appName": "Attendance Ledger",
+  "datasetSize": 45000,
+  "defaultSeed": 20261223,
+  "defaultPageSize": 25,
+  "pageSizeOptions": [10, 25, 50, 100],
+  "maxPageSize": 200,
+  "maxQueryLength": 80,
+  "debounceMs": 140,
+  "atRiskThreshold": 75,
+  "departments": [
+    "Computer Science",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Mathematics",
+    "Physics",
+    "Biotechnology",
+    "Economics"
+  ],
+  "statuses": [
+    "Present",
+    "Late",
+    "Excused",
+    "Absent"
+  ],
+  "coursesByDepartment": {
+    "Computer Science": ["CS-101 Algorithms", "CS-204 Operating Systems", "CS-312 Databases", "CS-401 Compilers"],
+    "Electrical Engineering": ["EE-102 Circuits", "EE-210 Signal Processing", "EE-305 Embedded Systems", "EE-418 Power Grids"],
+    "Mechanical Engineering": ["ME-105 Statics", "ME-220 Thermodynamics", "ME-310 Fluid Mechanics", "ME-402 Robotics"],
+    "Civil Engineering": ["CE-108 Surveying", "CE-214 Structural Analysis", "CE-320 Geotechnics", "CE-411 Hydrology"],
+    "Mathematics": ["MA-110 Linear Algebra", "MA-205 Real Analysis", "MA-302 Probability", "MA-415 Topology"],
+    "Physics": ["PH-101 Classical Mechanics", "PH-208 Electromagnetism", "PH-315 Quantum I", "PH-409 Optics"],
+    "Biotechnology": ["BT-104 Cell Biology", "BT-211 Genetics", "BT-308 Bioprocessing", "BT-404 Bioinformatics"],
+    "Economics": ["EC-101 Microeconomics", "EC-203 Macroeconomics", "EC-314 Econometrics", "EC-407 Public Finance"]
+  },
+  "sortFields": [
+    "id",
+    "name",
+    "department",
+    "course",
+    "status",
+    "attendanceRate",
+    "sessionsAttended",
+    "lastCheckIn"
+  ],
+  "timings": {
+    "seedBudgetMs": 600,
+    "filterBudgetMs": 150,
+    "sortBudgetMs": 250,
+    "renderBudgetMs": 50
+  }
+}
